@@ -8,7 +8,7 @@ html {
 	max-width: 1280px;
 	min-width: 780px;
 	padding-top: 5px;
-	background-image: url(easymealsforstudents/WebProd_Logo4.svg);
+	background-image: url("WebProd_Logo4.svg"); 
 	background-repeat: repeat;
 	background-size: 20%;
 }
@@ -47,7 +47,7 @@ html {
 	padding: 5%;
 	background-color: #4c0410;
 	color: #ffe0a1;
-	background-image: url(easymealsforstudents/WEBLOGO.svg);
+	background-image: url("WEBLOGO.svg");
 	background-repeat: no-repeat;
 	background-size: 30%;
 	background-position-y: center;
